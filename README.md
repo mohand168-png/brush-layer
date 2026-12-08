@@ -1,6 +1,6 @@
 # Brush Layer for DaVinci Resolve
 
-Draw frame-by-frame animation in DaVinci Resolve with your own Photoshop brushes and pen pressure.
+Bring your Photoshop brushes to DaVinci Resolve and make them animate.
 
 **Free.** Windows 10 and 11, DaVinci Resolve free or Studio (tested on Resolve 21). **This is a beta:** save often, and [tell us what goes wrong](https://github.com/mohand168-png/brush-layer/issues/new/choose).
 
@@ -11,7 +11,7 @@ Draw frame-by-frame animation in DaVinci Resolve with your own Photoshop brushes
 - **Your Photoshop brushes.** Import `.abr` files, or follow your Photoshop's brushes: they come in automatically each time Photoshop quits. Brush Layer reads the whole preset (tip, spacing, shape and color dynamics, scattering, texture, dual brush, wet edges, noise), not just the tip image. Photoshop doesn't need to be running, and its files are never changed.
 - **Draw in Resolve's viewer** with pen pressure, tilt and rotation. The stroke shows while you draw, exactly as it renders.
 - **Strokes stay strokes.** They're saved in the project as data, not pictures, so they render sharp at any resolution and can be redrawn with another brush (Rebrush).
-- **Animation tools:** a new drawing per frame or per hold, onion skin, write-on, and boil.
+- **Make them animate.** Write-on draws your strokes in as you drew them, boil makes held strokes shimmer, and new drawings with onion skin let you redraw over time.
 
 ## Install
 
@@ -35,10 +35,10 @@ Windows 10 PCs without Microsoft Edge WebView2 get a link to install it; Windows
 
 | | |
 | --- | --- |
-| **New Drawing** | Starts an empty drawing at the playhead. Move the Drawing keyframes to retime. |
-| **Onion skin** | In the brush window: the drawings before and after, faded behind the one you're drawing. Never rendered. |
 | **Write-on** | Strokes draw themselves in the order you drew them: keyframe Progress, or play them at Recorded Speed. |
 | **Boil** | Wobble and Jitter make held drawings shimmer; Boil Rate sets how long each look holds. |
+| **New Drawing** | Starts an empty drawing at the playhead. Move the Drawing keyframes to retime. |
+| **Onion skin** | In the brush window: the drawings before and after, faded behind the one you're drawing. Never rendered. |
 | **Drawings** | Duplicate, clear, copy and paste drawings, also between clips. |
 | **Rebrush** | Redraw a drawing with another brush, size or color. |
 
