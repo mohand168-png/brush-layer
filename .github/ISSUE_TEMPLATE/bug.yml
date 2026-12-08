@@ -1,0 +1,22 @@
+name: Something went wrong
+description: A crash, a freeze, a wrong render, or something that doesn't work.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did just before, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Bug report file
+      description: In the brush window, click "Make a bug report..." and drag the file from your desktop here. It has no drawings or brushes in it.
+    validations:
+      required: true
+  - type: input
+    id: tablet
+    attributes:
+      label: Your tablet or pen, if you use one

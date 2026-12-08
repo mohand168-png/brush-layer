@@ -1,0 +1,16 @@
+name: A/B test results
+description: Send back your results from the "Which one is Photoshop?" test.
+labels: [ab-test]
+body:
+  - type: textarea
+    id: results
+    attributes:
+      label: Results file
+      description: Drag the "ab-results ....json" file the test page saved here.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything you noticed
+      description: Optional. What gave it away, when you could tell.

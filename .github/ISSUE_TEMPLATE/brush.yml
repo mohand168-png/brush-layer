@@ -1,0 +1,23 @@
+name: Brush looks wrong
+description: A brush draws differently from Photoshop.
+labels: [brush]
+body:
+  - type: input
+    id: brush
+    attributes:
+      label: Brush and pack name
+      description: Where the pack comes from, if it's free to download.
+    validations:
+      required: true
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Screenshots
+      description: The same kind of stroke in Brush Layer and in Photoshop, at the same size and color.
+    validations:
+      required: true
+  - type: textarea
+    id: difference
+    attributes:
+      label: What looks different?
+      description: Size, spacing, scatter, texture, color, how pressure fades it...
