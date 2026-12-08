@@ -48,6 +48,8 @@ Windows 10 PCs without Microsoft Edge WebView2 get a link to install it; Windows
 | --- | --- | --- |
 | Viewer | Ctrl while drawing | Erase |
 | Viewer | Alt + right-drag | Size (left and right) and hardness (up and down) |
+| Viewer | Alt + click | Pick a color from a line or the picture. Drag to compare it with the current color; let go to keep it |
+| Brush window | Eyedropper button | The next click in the viewer picks a color |
 | Brush window | X / D | Swap colors / black and white |
 | Brush window | E / B | Eraser / brush |
 
