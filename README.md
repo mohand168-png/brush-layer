@@ -15,7 +15,7 @@ Bring your Photoshop brushes to DaVinci Resolve and make them animate.
 
 ## Install
 
-1. Download `Brush Layer <version> Setup.exe` from [Releases](https://github.com/mohand168-png/brush-layer/releases).
+1. Download `BrushLayer-<version>-Setup.exe` from [Releases](https://github.com/mohand168-png/brush-layer/releases).
 2. Close DaVinci Resolve and run it. The beta isn't signed yet, so Windows may say "Windows protected your PC": click **More info**, then **Run anyway**.
 3. Start Resolve. Brush Layer is in **Effects > Open FX > Filters > Brush**.
 
