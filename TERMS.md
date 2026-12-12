@@ -18,7 +18,7 @@ Brush Layer is not made, endorsed or supported by Adobe or Blackmagic Design. Ph
 
 ## Privacy
 
-Brush Layer collects no data and sends nothing over the internet. Your brushes, settings and pen log stay in %APPDATA%\BrushPlugin on your computer. A bug report is a file that you choose to send; it contains version numbers, your graphics card and pen details, and the names of your brush packs, but no drawings and no brushes.
+Brush Layer collects no data and sends nothing over the internet. Your brushes, settings and pen log stay in %APPDATA%\BrushPlugin on your computer. A bug report is a file that you choose to send; it contains version numbers, your graphics card and pen details, how fast your last lines drew, and the names of your brush packs, but no drawings and no brushes.
 
 ## Third-party software
 

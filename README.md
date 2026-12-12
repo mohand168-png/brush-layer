@@ -55,7 +55,7 @@ Windows 10 PCs without Microsoft Edge WebView2 get a link to install it; Windows
 
 ## Reporting a problem
 
-In the brush window, click **Make a bug report...** at the bottom. It saves a text file on your desktop with version numbers, your graphics card, your PC's speed and your pen details: no drawings, no brushes. Then [open an issue](https://github.com/mohand168-png/brush-layer/issues/new/choose), describe what happened, and attach the file.
+In the brush window, click **Make a bug report...** at the bottom. It saves a text file on your desktop with version numbers, your graphics card, your PC's speed, how fast your last lines drew and your pen details: no drawings, no brushes. Then [open an issue](https://github.com/mohand168-png/brush-layer/issues/new/choose), describe what happened, and attach the file.
 
 A brush that looks wrong next to Photoshop? Use the **Brush looks wrong** issue, with a screenshot from each.
 
